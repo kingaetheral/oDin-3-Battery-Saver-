@@ -1,0 +1,6 @@
+id=Odin3BS
+name=Odin 3 Battery Saver
+version=v2.1.3-odin3-nowebui
+versionCode=213100
+author=King Aether
+description=Battery saver for the AYN Odin 3 Ultra (Snapdragon 8 Elite), based on Xtreme Battery Saver. WebUI/local httpd server removed - config is edited as a plain text file or managed via the XBSctl command line only, nothing listens on a port. Ships with power profiles tuned for this device's 2 Prime + 6 Performance Oryon core layout.
